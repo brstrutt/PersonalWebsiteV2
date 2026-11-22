@@ -1,7 +1,7 @@
 ---
 title: "Shopping List"
 date: 2023-08-13
-lastmod: 2026-11-19 10:35:36
+lastmod: 2026-11-22 12:16:33
 ---
 
 ## Books
@@ -24,3 +24,4 @@ lastmod: 2026-11-19 10:35:36
 - Simple kitchen timer
 - Small rice cooker
 - DND dice (some thing like one of these: [1](https://mysterydicegoblin.com/products/mystery-dice-set), [2](https://mysterydicegoblin.com/products/sharp-mystery-dice), [3](https://mysterydicegoblin.com/products/mystery-metal-dice))
+- knife sharpener
