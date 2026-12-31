@@ -18,5 +18,4 @@ lastmod: 2026-12-31 11:52:33
 - Legend of Zelda: Ocarina of Time remake for Switch 2
 - Clothes dryer cover like the one Tom has in his kitchen, it seems like a good idea
 - High qualifty Dehumidifier + Air Purifier
-- Small rice cooker
 - DND dice (some thing like one of these: [1](https://mysterydicegoblin.com/products/mystery-dice-set), [2](https://mysterydicegoblin.com/products/sharp-mystery-dice), [3](https://mysterydicegoblin.com/products/mystery-metal-dice))
